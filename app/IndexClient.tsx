@@ -302,17 +302,6 @@ export default function IndexClient({ children }: { children: ReactNode }) {
             </span>
           </motion.h1>
 
-          <motion.p
-            data-speakable="true"
-            className="font-body text-base md:text-lg lg:text-xl text-center max-w-2xl mt-10 leading-relaxed text-cream/92"
-            initial={{ opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.65 }}
-          >
-            I spent 20 years building live shows. Now I build the software that runs them — and a
-            few other things along the way.
-          </motion.p>
-
           <motion.div
             className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
             initial={{ opacity: 0 }}
