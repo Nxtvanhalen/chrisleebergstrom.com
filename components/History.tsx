@@ -21,11 +21,6 @@ const CREDITS = [
     detail:
       'Venue operations and production direction. Two decades of front-of-house and studio work — some of it credited, some of it not.',
   },
-  {
-    code: '20Y+',
-    label: 'Span',
-    detail: 'Twenty-plus years building live shows. Now building the software that runs them.',
-  },
 ];
 
 export default function History() {
