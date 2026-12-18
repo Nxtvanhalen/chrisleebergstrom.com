@@ -1,6 +1,6 @@
 # Chris Lee Bergstrom
 
-> "I spent 20 years building live shows. Now I build the software that runs them — and a few other things along the way."
+> AI developer with 20 years in live entertainment. Building agentic software for venues, tours, and live events — front-of-house engineer turned full-stack developer.
 
 Last updated: 2026-10-28. The "What's new" section below is kept in step with EVE's brief (the site's chat concierge); when they disagree, this file is the stale one.
 
