@@ -10,6 +10,10 @@ const nextConfig = {
     // 64 KiB (lib/eve-validation.ts) and a Sentry envelope on /monitoring can
     // approach 1 MB. Lower it only with both in mind.
     proxyClientMaxBodySize: '1mb',
+    // Off: otherwise `next dev` writes an "upgrade reminders" block into AGENTS.md
+    // (hand-maintained) and nudges coding agents toward upgrades mid-task.
+    // Security advisories still reach us through Dependabot, CI and `bun audit`.
+    agentUpgrade: false,
   },
   poweredByHeader: false,
   generateEtags: false,
