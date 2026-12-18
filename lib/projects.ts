@@ -20,15 +20,15 @@ export type Project = {
 
 const PROJECTS = {
   underground: {
-    title: 'The Underground',
+    title: 'Beacon Underground',
     kind: 'Venue-management sim',
     href: 'https://underground-venue-manager.onrender.com',
     stat: 'Live · Browser game',
     blurb:
-      'Run a small underground music venue — book bands, keep the crew right, dodge incidents, balance the books. A PNW dive-bar sim in cyberpunk-noir. Twenty years of running venues, turned into a game.',
+      'An old palace theatre turned rock club, wired top to bottom with Beacons. Walk the rooms, book the bands and run the night through your crew, then watch the show from the FOH booth in the 3D Live Room. Treat people well and keep the neighbors onside. Twenty years of running venues, turned into a game.',
     image: {
-      src: '/images/COVER.jpg',
-      alt: 'The Underground — cyberpunk-noir illustration of a neon-lit dive bar with crowd queued under rain, branded marquee, and venue facade',
+      src: '/images/projects/beacon-underground.jpg',
+      alt: 'Beacon Underground — the 3D Live Room seen from the sound booth: a band on a lit stage in an old palace theatre, a packed floor, the mixing desk in front and the simulated Beacons readout at the side',
       fit: 'cover',
     },
   },
@@ -76,18 +76,18 @@ const PROJECTS = {
 
 /** Home page "Selected Work" — the spine. */
 export const FEATURED_PROJECTS: Project[] = [
+  PROJECTS.beacons,
   PROJECTS.underground,
   PROJECTS.byte,
-  PROJECTS.beacons,
   PROJECTS.fuelEstimator,
 ];
 
 /** /projects "Live" — everything shipped and public. */
 export const LIVE_PROJECTS: Project[] = [
+  PROJECTS.beacons,
   PROJECTS.underground,
   PROJECTS.byte,
   PROJECTS.fuelEstimator,
-  PROJECTS.beacons,
 ];
 
 /** Two-digit index for card eyebrows: 0 → "01". */

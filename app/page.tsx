@@ -196,10 +196,10 @@ const landingSchema = {
     {
       '@type': 'SoftwareApplication',
       '@id': 'https://chrisleebergstrom.com/#underground',
-      name: 'The Underground',
-      alternateName: 'The Underground — Venue Management Sim',
+      name: 'Beacon Underground',
+      alternateName: 'Beacon Underground — Venue Management Sim',
       description:
-        'A venue-management sim. Run a small underground music venue in cyberpunk-noir — book bands, keep the crew right, dodge incidents, balance the books. Twenty years of running venues, turned into a piece of working software.',
+        'A venue-management sim. Run an old palace theatre turned rock club, wired top to bottom with Beacons sound and environment monitoring: walk the rooms, book the bands, work through your crew and keep the neighbors onside. Twenty years of running venues, turned into a piece of working software. Free in the browser, in English and Spanish.',
       url: 'https://underground-venue-manager.onrender.com',
       applicationCategory: 'GameApplication',
       applicationSubCategory: 'Simulation',
@@ -208,7 +208,7 @@ const landingSchema = {
       author: { '@id': 'https://chrisleebergstrom.com/about#person' },
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       genre: 'Management simulation',
-      keywords: 'venue management, music sim, cyberpunk noir, dive bar, browser game',
+      keywords: 'venue management, music venue sim, rock club, live sound, Beacons, browser game',
     },
     {
       '@type': 'SoftwareApplication',
@@ -271,9 +271,9 @@ const landingSchema = {
         cssSelector: ['[data-speakable]'],
       },
       mainContentOfPage: [
+        { '@id': 'https://chrisleebergstrom.com/#beacons' },
         { '@id': 'https://chrisleebergstrom.com/#underground' },
         { '@id': 'https://chrisleebergstrom.com/#byte' },
-        { '@id': 'https://chrisleebergstrom.com/#beacons' },
         { '@id': 'https://chrisleebergstrom.com/#fuel-estimator' },
       ],
     },

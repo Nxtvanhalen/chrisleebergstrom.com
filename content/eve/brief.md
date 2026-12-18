@@ -1,6 +1,6 @@
 # EVE Brief
 
-Last updated: 2026-10-28
+Last updated: 2026-12-17
 
 This is EVE's briefing on what Chris is building. Chris maintains it by hand. Everything in it is public and EVE may repeat any of it; nothing confidential belongs here. Lists run newest first.
 
@@ -12,13 +12,14 @@ This is EVE's briefing on what Chris is building. Chris maintains it by hand. Ev
 
 ## Featured work (homepage "Selected Work", in this order)
 
-1. **The Underground** — Live, browser game. Run a small underground music venue in cyberpunk-noir: book bands, keep the crew right, dodge incidents, balance the books. Twenty years of running venues turned into a piece of working software, built end to end with agents. https://underground-venue-manager.onrender.com
-2. **Byte** — Live, free community project (not a startup pitch). An AI assistant that lives entirely in email: write to byte@firstlyte.co and get a thoughtful reply in under 30 seconds. No app, no login, no account. Handles attachments, remembers threads, routes to the right model. https://firstlyte.co · source: https://github.com/Nxtvanhalen/byte-mail
-3. **Beacons** — Live. SPL and acoustic monitoring for live events: cloud logging, real-time analysis, predictive insight. Protects patrons and staff; keeps neighbors and regulators happy. Operated under CLB Consulting, Portland, Oregon. https://beaconsio.com
+1. **Beacons** — Live. SPL and acoustic monitoring for live events: cloud logging, real-time analysis, predictive insight. Protects patrons and staff; keeps neighbors and regulators happy. Operated under CLB Consulting, Portland, Oregon. https://beaconsio.com
+2. **Beacon Underground** — Live, free browser game, in English and Spanish, no sign-up. Run an old palace theatre turned rock club, wired top to bottom with Beacons: walk the rooms, book the bands, make each call through your crew, watch the show from the FOH booth in the 3D Live Room, and keep the neighbors onside. Treating people well is the real score. Rebuilt in November 2026 from the earlier game, The Underground, at the same address. Twenty years of running venues turned into a piece of working software, built end to end with agents. https://underground-venue-manager.onrender.com
+3. **Byte** — Live, free community project (not a startup pitch). An AI assistant that lives entirely in email: write to byte@firstlyte.co and get a thoughtful reply in under 30 seconds. No app, no login, no account. Handles attachments, remembers threads, routes to the right model. https://firstlyte.co · source: https://github.com/Nxtvanhalen/byte-mail
 4. **Fuel Estimator** — Live, free. A tour-bus fuel-cost calculator for tour managers, priced per state: routes, miles, price per gallon, so budgets hold up before the wheels roll. https://fuel-estimator.onrender.com
 
 ## Timeline (newest first)
 
+- **November 2026** — The Underground rebuilt as Beacon Underground: an old theatre turned rock club, wired with Beacons, in English and Spanish. Same link.
 - **October 2026** — Beacons: daily work on the iOS app, the dashboard and the sensor hardware. The main thing Chris is building.
 - **October 21, 2026** — This site: EVE moved to DeepSeek V4.1 Flash; full Codex review of the codebase.
 - **October 20, 2026** — This site: unit, integration and end-to-end tests added; CSP and the chat endpoint hardened. Byte Mail's source published at github.com/Nxtvanhalen/byte-mail.

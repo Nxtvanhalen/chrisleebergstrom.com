@@ -15,7 +15,7 @@ import ArchiveCard from './ArchiveCard';
 export const metadata: Metadata = {
   title: { absolute: 'Projects | Chris Lee Bergstrom — AI & Entertainment Tech' },
   description:
-    'Selected work and project archive from Chris Lee Bergstrom: agentic AI tools, entertainment-tech systems, and live-events software. Featuring The Underground, Byte, Fuel Estimator, Beacons, EVA, and more.',
+    'Selected work and project archive from Chris Lee Bergstrom: agentic AI tools, entertainment-tech systems, and live-events software. Featuring Beacons, Beacon Underground, Byte, Fuel Estimator, EVA, and more.',
   alternates: { canonical: 'https://chrisleebergstrom.com/projects' },
   openGraph: {
     title: 'Projects | Chris Lee Bergstrom',
@@ -70,13 +70,27 @@ const projectsSchema = {
   hasPart: [
     {
       '@type': 'SoftwareApplication',
-      name: 'The Underground',
+      '@id': 'https://chrisleebergstrom.com/#beacons',
+      name: 'Beacons',
+      url: 'https://beaconsio.com',
+      applicationCategory: 'UtilityApplication',
+      operatingSystem: 'iOS / Web',
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      provider: { '@id': 'https://chrisleebergstrom.com/#organization' },
+      keywords:
+        'SPL monitoring, acoustic monitoring, sound level monitoring, noise compliance, live events, Portland Oregon',
+      description:
+        'iPhone-based SPL and acoustic monitoring for live events. Cloud logging, real-time analysis, predictive insight. Operated by Christopher Lee Bergstrom (CLB Consulting), Portland, Oregon.',
+    },
+    {
+      '@type': 'SoftwareApplication',
+      name: 'Beacon Underground',
       url: 'https://underground-venue-manager.onrender.com',
       applicationCategory: 'GameApplication',
       operatingSystem: 'Web Browser',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       description:
-        'Venue-management sim in cyberpunk-noir — book bands, keep the crew right, dodge incidents, balance the books. Twenty years of running venues, turned into a game.',
+        'Venue-management sim: an old palace theatre turned rock club, wired with Beacons. Book the bands, run the night through your crew and keep the neighbors onside. Twenty years of running venues, turned into a game.',
     },
     {
       '@type': 'SoftwareApplication',
@@ -97,20 +111,6 @@ const projectsSchema = {
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       description:
         'Tour-bus fuel cost calculator — estimate fuel spend across routes, miles, and price-per-gallon so tour budgets hold up before the wheels roll.',
-    },
-    {
-      '@type': 'SoftwareApplication',
-      '@id': 'https://chrisleebergstrom.com/#beacons',
-      name: 'Beacons',
-      url: 'https://beaconsio.com',
-      applicationCategory: 'UtilityApplication',
-      operatingSystem: 'iOS / Web',
-      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-      provider: { '@id': 'https://chrisleebergstrom.com/#organization' },
-      keywords:
-        'SPL monitoring, acoustic monitoring, sound level monitoring, noise compliance, live events, Portland Oregon',
-      description:
-        'iPhone-based SPL and acoustic monitoring for live events. Cloud logging, real-time analysis, predictive insight. Operated by Christopher Lee Bergstrom (CLB Consulting), Portland, Oregon.',
     },
     {
       '@type': 'SoftwareApplication',
