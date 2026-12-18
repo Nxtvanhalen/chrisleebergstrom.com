@@ -11,7 +11,7 @@ Personal site of Chris Lee Bergstrom, and EVE, an AI concierge you can talk to.
 
 ## What this is
 
-The production site for Chris Lee Bergstrom, an AI developer with twenty years in live entertainment. It is a Next.js 16 App Router app with a strict, per-request-nonce Content Security Policy, and it ships EVE, a site-scoped assistant that streams replies from DeepSeek. The implementation is worth reading if you want a small, real-world example of a nonce CSP on the App Router, a validated and rate-limited LLM endpoint, and accessibility checks that run in CI on every route.
+The production site for Chris Lee Bergstrom: live sound, software, AI experiments and science fiction. It is a Next.js 16 App Router app with a strict, per-request-nonce Content Security Policy, and it ships EVE, a site-scoped assistant that streams replies from DeepSeek. The implementation is worth reading if you want a small, real-world example of a nonce CSP on the App Router, a validated and rate-limited LLM endpoint, and accessibility checks that run in CI on every route.
 
 ## Highlights
 

@@ -7,14 +7,14 @@ import Header from '@/components/Header';
 import BlogClient from './BlogClient';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Musings | Chris Lee Bergstrom — AI, Live Entertainment, Systems Thinking' },
+  title: { absolute: 'Musings | Chris Lee Bergstrom' },
   description:
-    'Musings on agentic AI, live entertainment technology, and the work of building software with AI as the team. Notes from Chris Lee Bergstrom.',
+    'Notes, questions and experiments from Chris Lee Bergstrom, plus The Archivists, a science fiction novella published one installment at a time.',
   alternates: { canonical: 'https://chrisleebergstrom.com/blog' },
   openGraph: {
     title: 'Musings | Chris Lee Bergstrom',
     description:
-      'Notes on agentic AI, live entertainment tech, and systems thinking from Chris Lee Bergstrom.',
+      'Notes, questions and experiments from Chris Lee Bergstrom, plus The Archivists, a science fiction novella published one installment at a time.',
     type: 'website',
     url: 'https://chrisleebergstrom.com/blog',
     images: OG_IMAGES,
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Musings | Chris Lee Bergstrom',
     description:
-      'Notes on agentic AI, live entertainment tech, and systems thinking from Chris Lee Bergstrom.',
+      'Notes, questions and experiments from Chris Lee Bergstrom, plus The Archivists, a science fiction novella published one installment at a time.',
   },
 };
 
@@ -32,7 +32,7 @@ const blogSchema = {
   '@type': 'Blog',
   name: 'Musings — Chris Lee Bergstrom',
   description:
-    'Notes on agentic AI, live entertainment tech, and systems thinking from Chris Lee Bergstrom',
+    'Notes, questions and experiments from Chris Lee Bergstrom, plus The Archivists, a science fiction novella published one installment at a time.',
   url: 'https://chrisleebergstrom.com/blog',
   publisher: {
     '@type': 'Organization',

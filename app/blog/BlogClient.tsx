@@ -124,7 +124,7 @@ export default function BlogClient() {
         title="From the Substack"
         intro={
           <>
-            Unfiltered notes on agentic AI, live entertainment, and systems thinking. Plus{' '}
+            Notes, questions and experiments. Plus{' '}
             <a
               href={`${SUBSTACK_URL}/p/the-archivist`}
               target="_blank"

@@ -11,13 +11,13 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     question: 'What do you actually do?',
     answer:
-      "I'm an AI developer with 20 years in live entertainment. I build agentic software for venues, tours, and live events — front-of-house engineer turned full-stack developer, using AI agents as the build team.\n\nI still consult on venue operations, AI training, and web security when it is the right fit. But the center of gravity is the work: shipped products, working demos, and the software that runs live shows.\n\nDeeply human, deeply technical, allergic to performative innovation. The work speaks first.",
+      "I mix sound, build software and write science fiction. I've spent more than twenty years in live entertainment, at front of house, on tour and on the venue side, and a lot of what I build starts with a question I picked up there.\n\nIf you're looking to hire me: I take on project work, and I consult on venue operations, AI training and web security when it's the right fit. The easiest way to start is an email to chrisleebergstrom@gmail.com.",
     category: 'About',
   },
   {
     question: 'How does the AI-native build process actually work?',
     answer:
-      'Five phases, one orchestrator. I ideate and decide; agents type. Three to four parallel branches at a time. Claude Code is the primary build agent — runs the dev loop, commits, auto-fixes lint and CI failures. Codex reviews the work brutally with a signed report; that critique gets fed back to Claude. A third model breaks the echo chamber when needed.\n\nDeploys go through my approval gate. Sentry monitors live and loops runtime errors back to the build agent. Documentation is self-maintaining — CLAUDE.md and memories update themselves so the next session inherits accumulated knowledge.',
+      'Five phases, one orchestrator. I ideate and decide; agents type. Three to four parallel branches at a time. Claude Code is the primary build agent — runs the dev loop, commits, auto-fixes lint and CI failures. Codex reviews the work brutally with a signed report; that critique gets fed back to Claude. A third model breaks the echo chamber when needed.\n\nDeploys go through my approval gate. Sentry monitors live and loops runtime errors back to the build agent. Documentation is self-maintaining — CLAUDE.md and memories update themselves so the next session inherits accumulated knowledge.\n\nThe longer version, with a worked example, is on the How I build and test things page at chrisleebergstrom.com/technical.',
     category: 'Method',
   },
   {

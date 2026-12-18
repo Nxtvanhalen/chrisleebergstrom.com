@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
 import { headers } from 'next/headers';
 import Image from 'next/image';
+import Link from 'next/link';
 import { OG_IMAGES } from '@/app/og-image';
 import ChatContextSetter from '@/components/ChatContextSetter';
+import DetailRow from '@/components/DetailRow';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import PageCta from '@/components/PageCta';
@@ -11,10 +13,10 @@ import SectionHeading from '@/components/SectionHeading';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'About | Chris Lee Bergstrom — Front-of-House Engineer Turned AI Developer',
+    absolute: 'About Chris Lee Bergstrom',
   },
   description:
-    'Origin story: 20 years in live entertainment — front of house, tour management, technical direction with The Dandy Warhols, Black Rebel Motorcycle Club, and Macklemore. Now building the software.',
+    'Sound engineer, tour manager, software developer and writer in Portland, Oregon. Front of house for The Dandy Warhols, Black Rebel Motorcycle Club and Macklemore, international tour management and venue technical direction.',
   robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   authors: [{ name: 'Chris Lee Bergstrom' }],
   keywords: [
@@ -32,18 +34,18 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: 'https://chrisleebergstrom.com/about' },
   openGraph: {
-    title: 'About | Chris Lee Bergstrom',
+    title: 'About Chris Lee Bergstrom',
     description:
-      'Origin story: 20 years in live entertainment — front of house, tour management, technical direction. Now building the software.',
+      'Sound engineer, tour manager, software developer and writer in Portland, Oregon. Front of house for The Dandy Warhols, Black Rebel Motorcycle Club and Macklemore, international tour management and venue technical direction.',
     type: 'website',
     url: 'https://chrisleebergstrom.com/about',
     images: OG_IMAGES,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About | Chris Lee Bergstrom',
+    title: 'About Chris Lee Bergstrom',
     description:
-      'Origin story: 20 years in live entertainment — front of house, tour management, technical direction. Now building the software.',
+      'Sound engineer, tour manager, software developer and writer in Portland, Oregon. Front of house for The Dandy Warhols, Black Rebel Motorcycle Club and Macklemore, international tour management and venue technical direction.',
   },
 };
 
@@ -55,9 +57,9 @@ const aboutSchema = {
     '@id': 'https://chrisleebergstrom.com/about#person',
     name: 'Chris Lee Bergstrom',
     alternateName: ['Chris Bergstrom', 'CLB'],
-    jobTitle: 'AI Developer',
+    jobTitle: ['Sound Engineer', 'Tour Manager', 'Software Developer', 'Writer'],
     description:
-      'AI developer with 20 years in live entertainment. Two decades of front-of-house, tour management, and technical direction — touring with The Dandy Warhols, Black Rebel Motorcycle Club, and Macklemore. Now building software with AI agents as the build team.',
+      'Sound engineer, tour manager, software developer and writer in Portland, Oregon. More than twenty years in live entertainment: front of house for The Dandy Warhols, Black Rebel Motorcycle Club and Macklemore, international tour management and venue technical direction. Builds software including Beacons, and is writing a science fiction novella, The Archivists.',
     image: 'https://chrisleebergstrom.com/images/profile/chris-profile.jpg',
     email: 'chrisleebergstrom@gmail.com',
     homeLocation: {
@@ -121,6 +123,28 @@ const aboutSchema = {
   },
 };
 
+// The touring credits, as a ledger. The homepage tells them in a sentence.
+const CREDITS = [
+  {
+    code: 'FOH',
+    label: 'Front of House',
+    detail:
+      'The Dandy Warhols. Black Rebel Motorcycle Club. Macklemore. Arenas, festivals, and civic halls.',
+  },
+  {
+    code: 'TM',
+    label: 'Tour Management',
+    detail:
+      'International touring. Routing, advancing, settling. The work that decides whether the show even reaches the stage.',
+  },
+  {
+    code: 'TD',
+    label: 'Technical Direction',
+    detail:
+      'Venue operations and production direction. Two decades of front-of-house and studio work — some of it credited, some of it not.',
+  },
+];
+
 const ALIASES = [
   'AI-Native Technical Architect',
   'Agentic Development Orchestrator',
@@ -181,10 +205,9 @@ export default async function AboutPage() {
               delay={0.2}
               className="font-body text-lg md:text-xl leading-relaxed text-white"
             >
-              A pattern-recognizing systems thinker spanning twenty-five domains, with expert depth
-              in seven. I operate an AI engineering team with multi-model role specialization,
-              adversarial review pipelines, and platform delegation. Fluent across the full
-              generative AI spectrum. I treat architecture and context engineering as source code.
+              A tour manager and a sound engineer can walk into the same room and see entirely
+              different problems. I've had both jobs. I've also been the guy at the venue who gets
+              the phone call from each of them.
             </Reveal>
 
             <Reveal
@@ -192,44 +215,45 @@ export default async function AboutPage() {
               on="mount"
               duration={0.8}
               delay={0.35}
-              className="font-body text-base md:text-lg mt-6 leading-relaxed text-cream/78"
+              className="font-body text-lg md:text-xl mt-6 leading-relaxed text-cream/85"
             >
-              Twenty-plus years in live entertainment — the domain expertise that makes every
-              product decision credible. Building with AI since the GPT-2/3 era. I lead with{' '}
-              <span className="text-mauve">"what do you think?"</span> and learn by building.
+              I think that's where I picked up the habit of asking,{' '}
+              <span className="text-mauve">“What do you think?”</span> It's a particularly useful
+              question when I'm convinced I already know the answer.
             </Reveal>
           </div>
         </section>
 
-        {/* Philosophy */}
+        {/* Credits */}
         <section
-          id="philosophy"
-          aria-labelledby="philosophy-heading"
+          id="credits"
+          aria-labelledby="credits-heading"
           className="relative px-6 py-16 md:py-20 lg:py-24"
         >
           <div className="mx-auto max-w-4xl">
-            <SectionHeading id="philosophy-heading" size="md">
-              Philosophy
+            <SectionHeading id="credits-heading" size="md">
+              Credits
             </SectionHeading>
 
-            <Reveal
-              as="blockquote"
-              x={-10}
-              margin="-80px"
-              duration={0.7}
-              className="mt-10 font-body text-lg md:text-xl leading-relaxed text-white border-l-2 border-mauve pl-6"
-            >
-              Optimizes for{' '}
-              <a
-                href="https://www.youtube.com/watch?v=fXIeFJCqsPs"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-mauve underline decoration-1 decoration-mauve/60 underline-offset-4 transition-colors hover:text-white"
+            <div className="mt-10 border-t border-white/10">
+              {CREDITS.map((credit, i) => (
+                <DetailRow key={credit.code} {...credit} delay={i * 0.05} />
+              ))}
+            </div>
+
+            <Reveal margin="-60px" delay={0.2} className="mt-10">
+              <Link
+                href="/technical"
+                className="group inline-flex items-center gap-2 font-mono text-[10px] md:text-xs tracking-[0.3em] uppercase text-white/70 transition-colors hover:text-white"
               >
-                Csikszentmihalyi's Flow state
-              </a>
-              . The entire AI methodology is engineered to keep challenge matched to skill — agents
-              handle tedium, the human stays at the architectural and creative layer.
+                <span>How I build and test things</span>
+                <span
+                  aria-hidden="true"
+                  className="transition-transform group-hover:translate-x-1 text-mauve"
+                >
+                  →
+                </span>
+              </Link>
             </Reveal>
           </div>
         </section>

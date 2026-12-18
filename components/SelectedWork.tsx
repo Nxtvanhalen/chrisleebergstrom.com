@@ -12,7 +12,7 @@ export default function SelectedWork() {
       className="relative px-6 py-12 md:py-16 lg:py-20"
     >
       <div className="mx-auto max-w-6xl">
-        <SectionHeading id="work-heading">Selected Work</SectionHeading>
+        <SectionHeading id="work-heading">Things I've Built</SectionHeading>
 
         <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-10">
           {FEATURED_PROJECTS.map((project, i) => (

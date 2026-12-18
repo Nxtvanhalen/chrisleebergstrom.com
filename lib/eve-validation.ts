@@ -31,6 +31,7 @@ export const EVE_CONTEXTS = [
   'FAQ',
   'Privacy',
   'SMS',
+  'Technical',
 ] as const;
 export type EveContext = (typeof EVE_CONTEXTS)[number];
 

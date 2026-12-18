@@ -12,7 +12,7 @@ import PressCard from './PressCard';
 export const metadata: Metadata = {
   title: { absolute: 'News & Press | Chris Lee Bergstrom' },
   description:
-    'Press coverage, podcast appearances, and music/video credits featuring Chris Lee Bergstrom — AI developer and 20-year live entertainment veteran.',
+    'Press coverage, podcast appearances, and music/video credits featuring Chris Lee Bergstrom — sound engineer, tour manager, software developer and writer.',
   alternates: { canonical: 'https://chrisleebergstrom.com/news' },
   openGraph: {
     title: 'News | Chris Lee Bergstrom',

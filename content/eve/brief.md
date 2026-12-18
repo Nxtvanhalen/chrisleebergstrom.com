@@ -10,7 +10,7 @@ This is EVE's briefing on what Chris is building. Chris maintains it by hand. Ev
 - **This site was rebuilt in October 2026**: a full test suite, a hardened Content Security Policy, and EVE moved to DeepSeek V4.1 Flash with streaming replies. The site gets rebuilt with each new model generation.
 - **Byte Mail's source is public.** The production code behind Byte is at github.com/Nxtvanhalen/byte-mail: Bun + Hono, DeepSeek with model routing, Redis threading, a safety layer for sensitive topics, and 560+ tests. Byte is still free at byte@firstlyte.co; outside users found it on their own and use it every day.
 
-## Featured work (homepage "Selected Work", in this order)
+## Featured work (homepage "Things I've Built", in this order)
 
 1. **Beacons** — Live. SPL and acoustic monitoring for live events: cloud logging, real-time analysis, predictive insight. Protects patrons and staff; keeps neighbors and regulators happy. Operated under CLB Consulting, Portland, Oregon. https://beaconsio.com
 2. **Beacon Underground** — Live, free browser game, in English and Spanish, no sign-up. Run an old palace theatre turned rock club, wired top to bottom with Beacons: walk the rooms, book the bands, make each call through your crew, watch the show from the FOH booth in the 3D Live Room, and keep the neighbors onside. Treating people well is the real score. Rebuilt in November 2026 from the earlier game, The Underground, at the same address. Twenty years of running venues turned into a piece of working software, built end to end with agents. https://underground-venue-manager.onrender.com
@@ -19,6 +19,7 @@ This is EVE's briefing on what Chris is building. Chris maintains it by hand. Ev
 
 ## Timeline (newest first)
 
+- **December 2026** — This site rewritten in Chris's own voice: a short introduction under his name, the projects, how he thinks, the road so far and his fiction, plus a new page on how he builds and tests things (/technical).
 - **November 2026** — The Underground rebuilt as Beacon Underground: an old theatre turned rock club, wired with Beacons, in English and Spanish. Same link.
 - **October 2026** — Beacons: daily work on the iOS app, the dashboard and the sensor hardware. The main thing Chris is building.
 - **October 21, 2026** — This site: EVE moved to DeepSeek V4.1 Flash; full Codex review of the codebase.

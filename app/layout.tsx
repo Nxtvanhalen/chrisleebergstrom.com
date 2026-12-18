@@ -47,11 +47,11 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL('https://chrisleebergstrom.com'),
   title: {
-    default: 'Chris Lee Bergstrom — AI Developer + 20 Years Live Entertainment',
+    default: 'Chris Lee Bergstrom',
     template: '%s | Chris Lee Bergstrom',
   },
   description:
-    'AI developer with 20 years in live entertainment. Building agentic software for venues, tours, and live events — front-of-house engineer turned full-stack developer, using AI agents as the build team.',
+    'Live sound, software, AI experiments and science fiction. A look inside Chris Lee Bergstrom’s workshop in Portland, Oregon.',
   // Site-wide fallback share image. Without one, any page missing its own
   // openGraph.images makes link previews (iMessage etc.) scrape the page and
   // pick the transparent header logo, which renders on a checkerboard.

@@ -1,5 +1,5 @@
 // The live, public projects — rendered by components/ProjectCard on the home
-// page ("Selected Work") and on /projects ("Live"). One record per project so
+// page ("Things I've Built") and on /projects ("Live"). One record per project so
 // the two pages can't drift apart.
 
 export type Project = {
@@ -8,6 +8,8 @@ export type Project = {
   href: string;
   stat: string;
   blurb: string;
+  /** A separate factual line under the blurb (Beacons' operator credit). */
+  credit?: string;
   image: {
     src: string;
     alt: string;
@@ -21,11 +23,11 @@ export type Project = {
 const PROJECTS = {
   underground: {
     title: 'Beacon Underground',
-    kind: 'Venue-management sim',
+    kind: 'A game about running a venue',
     href: 'https://underground-venue-manager.onrender.com',
     stat: 'Live · Browser game',
     blurb:
-      'An old palace theatre turned rock club, wired top to bottom with Beacons. Walk the rooms, book the bands and run the night through your crew, then watch the show from the FOH booth in the 3D Live Room. Treat people well and keep the neighbors onside. Twenty years of running venues, turned into a game.',
+      "You're running a rock club in an old palace theatre. Book the bands, look after your crew and try to make rent. I wanted to see how long you could keep the doors open while taking good care of the people on both sides of them.",
     image: {
       src: '/images/projects/beacon-underground.jpg',
       alt: 'Beacon Underground — the 3D Live Room seen from the sound booth: a band on a lit stage in an old palace theatre, a packed floor, the mixing desk in front and the simulated Beacons readout at the side',
@@ -34,11 +36,11 @@ const PROJECTS = {
   },
   byte: {
     title: 'Byte',
-    kind: 'AI assistant over email',
+    kind: 'AI by email',
     href: 'https://firstlyte.co',
     stat: 'Live · firstlyte.co',
     blurb:
-      'An AI assistant that lives in your inbox. Email byte@firstlyte.co, get a thoughtful reply in under 30 seconds — no app, no login, no account. Handles attachments, remembers threads, routes to the right model.',
+      'What if you could just send the damn thing an email? Write to byte@firstlyte.co, attach a file if you like, and carry on the conversation in your inbox. You already know how to use it.',
     image: {
       src: '/images/ByteEdit.jpeg',
       alt: 'Byte — AI assistant over email; brand sheet showing the BYTE wordmark, the B logo, and the prioritize / understand / remember / act process flow',
@@ -47,11 +49,11 @@ const PROJECTS = {
   },
   fuelEstimator: {
     title: 'Fuel Estimator',
-    kind: 'Tour-bus fuel calculator',
+    kind: 'Tour bus fuel calculator',
     href: 'https://fuel-estimator.onrender.com',
     stat: 'Live · fuel-estimator.onrender.com',
     blurb:
-      'A tour-bus fuel cost calculator for the road. Estimate fuel spend across routes, miles, and price-per-gallon so budgets hold up before the wheels roll. The arithmetic every tour manager does on a napkin — turned into a clean, shareable tool.',
+      "Somebody has to figure out what it'll cost to get the bus to the next gig. This does the math for the whole tour, with fuel prices along the route. I'm rather fond of anything that saves a tour manager a little arithmetic.",
     image: {
       src: '/images/projects/fuel-estimator.png',
       alt: 'Fuel Estimator — tour-bus fuel cost calculator logo with a fuel pump, gauge, and mountain road',
@@ -61,11 +63,12 @@ const PROJECTS = {
   },
   beacons: {
     title: 'Beacons',
-    kind: 'SPL & acoustic monitoring',
+    kind: 'Live sound monitoring',
     href: 'https://beaconsio.com',
     stat: 'Live · beaconsio.com',
     blurb:
-      'iPhone-based SPL and acoustic monitoring for live events. Cloud-based logging, real-time analysis, and predictive insight. Protects patrons and staff; keeps neighbors and regulators happy. Operated by Christopher Lee Bergstrom (CLB Consulting).',
+      "I know what the show sounds like at the mixing desk. What's happening at the back of the room? How about across the street? Beacons lets a crew follow sound levels in several places at once and look back at what happened over the course of the night.",
+    credit: 'Operated by Christopher Lee Bergstrom (CLB Consulting), Portland, Oregon.',
     image: {
       src: '/images/projects/beacons.png',
       alt: 'Beacons — iPhone-based SPL and acoustic monitoring dashboard for live events',
@@ -74,7 +77,7 @@ const PROJECTS = {
   },
 } satisfies Record<string, Project>;
 
-/** Home page "Selected Work" — the spine. */
+/** Home page "Things I've Built". */
 export const FEATURED_PROJECTS: Project[] = [
   PROJECTS.beacons,
   PROJECTS.underground,

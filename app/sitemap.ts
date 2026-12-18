@@ -5,12 +5,13 @@ import type { MetadataRoute } from 'next';
 // Bump a date when that route's content actually changes
 // (`git log -1 --format=%cs -- app/<route>` finds the last real edit).
 const LAST_MODIFIED: Record<string, string> = {
-  '/': '2026-10-05',
-  '/about': '2026-09-28',
-  '/projects': '2026-09-28',
-  '/blog': '2026-09-28',
+  '/': '2026-12-17',
+  '/about': '2026-12-17',
+  '/projects': '2026-12-17',
+  '/technical': '2026-12-17',
+  '/blog': '2026-12-17',
   '/news': '2026-09-28',
-  '/faq': '2026-09-28',
+  '/faq': '2026-12-17',
   '/privacy': '2026-10-21',
   '/sms': '2026-11-26',
 };
@@ -37,6 +38,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: lastModified('/projects'),
       changeFrequency: 'monthly',
       priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/technical`,
+      lastModified: lastModified('/technical'),
+      changeFrequency: 'monthly',
+      priority: 0.6,
     },
     {
       url: `${baseUrl}/blog`,
