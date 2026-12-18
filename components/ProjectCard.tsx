@@ -16,7 +16,7 @@ type ProjectCardProps = {
 };
 
 export default function ProjectCard({ code, project, variant = 'standard' }: ProjectCardProps) {
-  const { title, kind, blurb, stat, href, image } = project;
+  const { title, kind, blurb, credit, stat, href, image } = project;
   const featured = variant === 'featured';
 
   return (
@@ -83,6 +83,10 @@ export default function ProjectCard({ code, project, variant = 'standard' }: Pro
         >
           {blurb}
         </p>
+
+        {credit ? (
+          <p className="font-body text-sm mt-3 leading-relaxed text-cream/60">{credit}</p>
+        ) : null}
 
         <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-4 text-[10px] font-mono uppercase tracking-[0.25em]">
           <span className="text-mauve">{stat}</span>

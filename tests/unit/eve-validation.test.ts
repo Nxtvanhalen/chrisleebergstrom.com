@@ -53,6 +53,7 @@ describe('isEveContext', () => {
       'FAQ',
       'Privacy',
       'SMS',
+      'Technical',
     ]);
     expect(isEveContext('home')).toBe(false);
     expect(isEveContext('Admin')).toBe(false);

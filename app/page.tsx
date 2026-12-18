@@ -5,19 +5,20 @@ import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import History from '@/components/History';
-import Method from '@/components/Method';
-import OffTheClock from '@/components/OffTheClock';
+import HowIThink from '@/components/HowIThink';
+import Interests from '@/components/Interests';
+import Intro from '@/components/Intro';
+import OtherPursuits from '@/components/OtherPursuits';
 import SelectedWork from '@/components/SelectedWork';
-import Skills from '@/components/Skills';
 import IndexClient from './IndexClient';
 import { OG_IMAGES } from './og-image';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Chris Lee Bergstrom — AI Developer + 20 Years Live Entertainment',
+    absolute: 'Chris Lee Bergstrom',
   },
   description:
-    'AI developer with 20 years in live entertainment. Building agentic software for venues, tours, and live events — front-of-house engineer turned full-stack developer, using AI agents as the build team.',
+    'Live sound, software, AI experiments and science fiction. A look inside Chris Lee Bergstrom’s workshop in Portland, Oregon.',
   robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   authors: [{ name: 'Chris Lee Bergstrom' }],
   keywords: [
@@ -41,9 +42,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: 'https://chrisleebergstrom.com' },
   openGraph: {
-    title: 'Chris Lee Bergstrom — AI Developer + Live Entertainment',
+    title: 'Chris Lee Bergstrom',
     description:
-      'AI developer with 20 years in live entertainment. Building agentic software for venues, tours, and live events — front-of-house engineer turned full-stack developer.',
+      'Live sound, software, AI experiments and science fiction. A look inside Chris Lee Bergstrom’s workshop in Portland, Oregon.',
     type: 'website',
     url: 'https://chrisleebergstrom.com',
     images: OG_IMAGES,
@@ -51,9 +52,9 @@ export const metadata: Metadata = {
   // twitter.images is auto-filled from openGraph.images by Next.
   twitter: {
     card: 'summary_large_image',
-    title: 'Chris Lee Bergstrom — AI Developer + Live Entertainment',
+    title: 'Chris Lee Bergstrom',
     description:
-      'AI developer with 20 years in live entertainment. Building agentic software for venues, tours, and live events.',
+      'Live sound, software, AI experiments and science fiction. A look inside Chris Lee Bergstrom’s workshop in Portland, Oregon.',
   },
 };
 
@@ -72,7 +73,7 @@ const landingSchema = {
       },
       image: 'https://chrisleebergstrom.com/images/profile/chris-profile.jpg',
       description:
-        'CLB Consulting is the business entity behind Chris Lee Bergstrom — an AI developer with 20 years in live entertainment, building agentic software for venues, tours, and live events. Available for consulting on venue operations, AI training, and web security.',
+        'CLB Consulting is the business entity behind Chris Lee Bergstrom, a sound engineer, tour manager, software developer and writer in Portland, Oregon, with more than twenty years in live entertainment. It operates Beacons and is available for consulting on venue operations, AI training and web security.',
       founder: {
         '@type': 'Person',
         '@id': 'https://chrisleebergstrom.com/about#person',
@@ -144,7 +145,7 @@ const landingSchema = {
       alternateName: ['Chris Bergstrom', 'CLB'],
       jobTitle: 'AI Developer',
       description:
-        'AI developer with 20 years in live entertainment. Two decades of front-of-house, tour management, and technical direction — touring with The Dandy Warhols, Black Rebel Motorcycle Club, and Macklemore. Now building software with AI agents as the build team.',
+        'Sound engineer, tour manager, software developer and writer in Portland, Oregon. More than twenty years in live entertainment: front of house for The Dandy Warhols, Black Rebel Motorcycle Club and Macklemore, international tour management and venue technical direction. Builds software including Beacons, and is writing a science fiction novella, The Archivists.',
       url: 'https://chrisleebergstrom.com/about',
       image: 'https://chrisleebergstrom.com/images/profile/chris-profile.jpg',
       worksFor: {
@@ -199,7 +200,7 @@ const landingSchema = {
       name: 'Beacon Underground',
       alternateName: 'Beacon Underground — Venue Management Sim',
       description:
-        'A venue-management sim. Run an old palace theatre turned rock club, wired top to bottom with Beacons sound and environment monitoring: walk the rooms, book the bands, work through your crew and keep the neighbors onside. Twenty years of running venues, turned into a piece of working software. Free in the browser, in English and Spanish.',
+        'A browser game about running a venue: a rock club in an old palace theatre, wired with Beacons sound and environment monitoring. Book the bands, look after the crew and try to make rent. Free, in English and Spanish, no sign-up.',
       url: 'https://underground-venue-manager.onrender.com',
       applicationCategory: 'GameApplication',
       applicationSubCategory: 'Simulation',
@@ -216,7 +217,7 @@ const landingSchema = {
       name: 'Byte',
       alternateName: 'Byte — AI Assistant Over Email',
       description:
-        'An AI assistant that lives in your inbox. Email byte@firstlyte.co, get a thoughtful reply in under 30 seconds — no app, no login, no account. Handles attachments, remembers threads, routes to the right model. Free community project.',
+        'AI by email. Write to byte@firstlyte.co, attach a file if you like, and carry on the conversation in your inbox: no app, no login, no account. Handles attachments, remembers threads and routes to the right model. Free community project.',
       url: 'https://firstlyte.co',
       applicationCategory: 'CommunicationApplication',
       operatingSystem: 'Web / Email',
@@ -231,7 +232,7 @@ const landingSchema = {
       name: 'Beacons',
       alternateName: 'Beacons — SPL & Acoustic Monitoring',
       description:
-        'iPhone-based SPL and acoustic monitoring for live events. Cloud-based logging, real-time analysis, and predictive insight. Protects patrons and staff; keeps neighbors and regulators happy. Operated by Christopher Lee Bergstrom (CLB Consulting) in Portland, Oregon, serving the Pacific Northwest.',
+        'SPL and acoustic monitoring for live events: a crew can follow sound levels in several places at once, from the mixing desk to the back of the room and across the street, and look back at what happened over the night. iPhone app, web dashboard and cloud logging. Operated by Christopher Lee Bergstrom (CLB Consulting) in Portland, Oregon, serving the Pacific Northwest.',
       url: 'https://beaconsio.com',
       applicationCategory: 'UtilityApplication',
       operatingSystem: 'iOS / Web',
@@ -248,7 +249,7 @@ const landingSchema = {
       name: 'Fuel Estimator',
       alternateName: 'Fuel Estimator — Tour-Bus Fuel Calculator',
       description:
-        'Tour-bus fuel cost calculator — estimate fuel spend across routes, miles, and price-per-gallon so tour budgets hold up before the wheels roll.',
+        'Tour bus fuel calculator: works out what it will cost to get the bus through the whole tour, with fuel prices along the route.',
       url: 'https://fuel-estimator.onrender.com',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Web Browser',
@@ -262,7 +263,7 @@ const landingSchema = {
       '@type': 'WebPage',
       '@id': 'https://chrisleebergstrom.com/#webpage',
       url: 'https://chrisleebergstrom.com',
-      name: 'Chris Lee Bergstrom — AI Developer + 20 Years Live Entertainment',
+      name: 'Chris Lee Bergstrom',
       isPartOf: { '@id': 'https://chrisleebergstrom.com/#website' },
       about: { '@id': 'https://chrisleebergstrom.com/about#person' },
       mainEntity: { '@id': 'https://chrisleebergstrom.com/about#person' },
@@ -283,7 +284,7 @@ const landingSchema = {
       url: 'https://chrisleebergstrom.com',
       name: 'Chris Lee Bergstrom',
       description:
-        'Personal portfolio of Chris Lee Bergstrom — AI developer with 20 years in live entertainment.',
+        'Chris Lee Bergstrom’s workshop: live sound, software, AI experiments and science fiction.',
       publisher: {
         '@id': 'https://chrisleebergstrom.com/#organization',
       },
@@ -306,11 +307,12 @@ export default async function LandingPage() {
       <Header />
       <ChatContextSetter context="Home" />
       <IndexClient>
+        <Intro />
         <SelectedWork />
-        <Method />
-        <Skills />
+        <HowIThink />
+        <Interests />
         <History />
-        <OffTheClock />
+        <OtherPursuits />
         <Contact />
       </IndexClient>
       <Footer />

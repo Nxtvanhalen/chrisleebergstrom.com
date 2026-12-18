@@ -13,32 +13,32 @@ import { cardCode, LIVE_PROJECTS } from '@/lib/projects';
 import ArchiveCard from './ArchiveCard';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Projects | Chris Lee Bergstrom — AI & Entertainment Tech' },
+  title: { absolute: 'The Workshop · Chris Lee Bergstrom' },
   description:
-    'Selected work and project archive from Chris Lee Bergstrom: agentic AI tools, entertainment-tech systems, and live-events software. Featuring Beacons, Beacon Underground, Byte, Fuel Estimator, EVA, and more.',
+    'Some of these started on the road. Others started with “I wonder if…”. Things Chris Lee Bergstrom has built: Beacons, Beacon Underground, Byte, Fuel Estimator, and the archive behind them.',
   alternates: { canonical: 'https://chrisleebergstrom.com/projects' },
   openGraph: {
-    title: 'Projects | Chris Lee Bergstrom',
+    title: 'The Workshop · Chris Lee Bergstrom',
     description:
-      'Selected work from Chris Lee Bergstrom: agentic AI tools, entertainment-tech systems, and live-events software.',
+      'Some of these started on the road. Others started with “I wonder if…”. Things Chris Lee Bergstrom has built.',
     type: 'website',
     url: 'https://chrisleebergstrom.com/projects',
     images: OG_IMAGES,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Projects | Chris Lee Bergstrom',
+    title: 'The Workshop · Chris Lee Bergstrom',
     description:
-      'Selected work from Chris Lee Bergstrom: agentic AI tools, entertainment-tech systems, and live-events software.',
+      'Some of these started on the road. Others started with “I wonder if…”. Things Chris Lee Bergstrom has built.',
   },
 };
 
 const projectsSchema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'Projects — Chris Lee Bergstrom',
+  name: 'The Workshop — Chris Lee Bergstrom',
   description:
-    'Showcase of AI, entertainment-tech, and live-events projects by Chris Lee Bergstrom.',
+    'Things Chris Lee Bergstrom has built: live sound monitoring, a game about running a venue, AI by email, a tour bus fuel calculator, and the archive behind them.',
   url: 'https://chrisleebergstrom.com/projects',
   author: {
     '@type': 'Person',
@@ -80,7 +80,7 @@ const projectsSchema = {
       keywords:
         'SPL monitoring, acoustic monitoring, sound level monitoring, noise compliance, live events, Portland Oregon',
       description:
-        'iPhone-based SPL and acoustic monitoring for live events. Cloud logging, real-time analysis, predictive insight. Operated by Christopher Lee Bergstrom (CLB Consulting), Portland, Oregon.',
+        'SPL and acoustic monitoring for live events: a crew can follow sound levels in several places at once, from the mixing desk to the back of the room and across the street, and look back at what happened over the night. iPhone app, web dashboard and cloud logging. Operated by Christopher Lee Bergstrom (CLB Consulting), Portland, Oregon.',
     },
     {
       '@type': 'SoftwareApplication',
@@ -90,7 +90,7 @@ const projectsSchema = {
       operatingSystem: 'Web Browser',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       description:
-        'Venue-management sim: an old palace theatre turned rock club, wired with Beacons. Book the bands, run the night through your crew and keep the neighbors onside. Twenty years of running venues, turned into a game.',
+        'A browser game about running a venue: a rock club in an old palace theatre, wired with Beacons sound and environment monitoring. Book the bands, look after the crew and try to make rent. Free, in English and Spanish, no sign-up.',
     },
     {
       '@type': 'SoftwareApplication',
@@ -100,7 +100,7 @@ const projectsSchema = {
       operatingSystem: 'Web / Email',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       description:
-        'AI assistant that lives in your inbox. Email byte@firstlyte.co for thoughtful replies in under 30 seconds — no app, no login.',
+        'AI by email. Write to byte@firstlyte.co, attach a file if you like, and carry on the conversation in your inbox: no app, no login, no account. Handles attachments, remembers threads and routes to the right model. Free community project.',
     },
     {
       '@type': 'SoftwareApplication',
@@ -110,7 +110,7 @@ const projectsSchema = {
       operatingSystem: 'Web Browser',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       description:
-        'Tour-bus fuel cost calculator — estimate fuel spend across routes, miles, and price-per-gallon so tour budgets hold up before the wheels roll.',
+        'Tour bus fuel calculator: works out what it will cost to get the bus through the whole tour, with fuel prices along the route.',
     },
     {
       '@type': 'SoftwareApplication',
@@ -255,9 +255,9 @@ export default async function ProjectsPage() {
       >
         <PageHero
           eyebrow="Projects"
-          title="The Full Workshop"
+          title="The Workshop"
           width="6xl"
-          intro="The four cards on the homepage are the spine. Everything below is the archive — shipped work, internal infrastructure, and ongoing experiments. Each line a different way of asking: what does it look like when twenty years of running shows meets an AI build team?"
+          intro="Some of these started on the road. Others started with “I wonder if…”"
         />
 
         {/* Live spine */}

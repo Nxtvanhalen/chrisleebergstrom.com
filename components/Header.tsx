@@ -19,10 +19,10 @@ const LOGO_MASK = 'mask-fade-edges [--mask-fade:12%]';
 
 // Navigation links configuration
 const NAV_LINKS = [
-  { href: '/about', label: 'About Chris', description: 'Background and expertise' },
-  { href: '/projects', label: 'Projects', description: 'Portfolio and gallery' },
+  { href: '/about', label: 'About Chris', description: 'The longer story' },
+  { href: '/projects', label: 'Projects', description: 'The workshop' },
   { href: '/news', label: 'News/Press', description: 'Latest coverage' },
-  { href: '/blog', label: 'Musings', description: 'Strategic insights' },
+  { href: '/blog', label: 'Musings', description: 'Notes, questions and experiments' },
   { href: '/faq', label: 'FAQ', description: 'Common questions' },
 ];
 
