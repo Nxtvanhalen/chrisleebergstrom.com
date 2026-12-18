@@ -174,9 +174,9 @@ Live projects linked from the site:
 
 | Project | What | Where |
 | --- | --- | --- |
-| The Underground | Venue-management sim, a browser game | [underground-venue-manager.onrender.com](https://underground-venue-manager.onrender.com) |
-| Byte | AI assistant over email: write to byte@firstlyte.co | [firstlyte.co](https://firstlyte.co) · [source](https://github.com/Nxtvanhalen/byte-mail) |
 | Beacons | SPL and acoustic monitoring for live events | [beaconsio.com](https://beaconsio.com) |
+| Beacon Underground | Venue-management sim, a browser game | [underground-venue-manager.onrender.com](https://underground-venue-manager.onrender.com) |
+| Byte | AI assistant over email: write to byte@firstlyte.co | [firstlyte.co](https://firstlyte.co) · [source](https://github.com/Nxtvanhalen/byte-mail) |
 | Fuel Estimator | Tour-bus fuel cost calculator | [fuel-estimator.onrender.com](https://fuel-estimator.onrender.com) |
 
 ## License
