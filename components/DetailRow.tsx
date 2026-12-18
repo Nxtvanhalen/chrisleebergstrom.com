@@ -1,12 +1,12 @@
 import Reveal from './Reveal';
 
-// One ledger-style row — code | label | detail — used by the Method, Skills and
-// History sections. Rows stack under a `border-t border-white/10` container.
+// One ledger-style row — code | label | detail — used by the /technical steps and kit
+// and the /about credits. Rows stack under a `border-t border-white/10` container.
 
 type DetailRowProps = {
   code: string;
   label: string;
-  /** Mono sub-label under the label (Method uses it for who drives each phase). */
+  /** Mono sub-label under the label (/technical uses it for who does each step). */
   sub?: string;
   detail: string;
   delay?: number;

@@ -57,7 +57,7 @@ const aboutSchema = {
     '@id': 'https://chrisleebergstrom.com/about#person',
     name: 'Chris Lee Bergstrom',
     alternateName: ['Chris Bergstrom', 'CLB'],
-    jobTitle: 'AI Developer',
+    jobTitle: ['Sound Engineer', 'Tour Manager', 'Software Developer', 'Writer'],
     description:
       'Sound engineer, tour manager, software developer and writer in Portland, Oregon. More than twenty years in live entertainment: front of house for The Dandy Warhols, Black Rebel Motorcycle Club and Macklemore, international tour management and venue technical direction. Builds software including Beacons, and is writing a science fiction novella, The Archivists.',
     image: 'https://chrisleebergstrom.com/images/profile/chris-profile.jpg',

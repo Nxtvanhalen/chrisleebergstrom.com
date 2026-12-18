@@ -132,7 +132,7 @@ Secondary pages still exist as deeper destinations:
 * /projects — the workshop: the featured work plus older experiments.
 * /technical — how Chris builds and tests things: who decides what, one worked example, and the tools (dated).
 * /news — press / podcast / video credits.
-* /blog (Musings) — Substack-style notes on AI, live entertainment, systems thinking.
+* /blog (Musings) — notes, questions and experiments, plus The Archivists.
 * /faq — common questions.
 * /privacy — the privacy policy, including where chat messages go.
 * /sms — SMS notification terms (opt-in, STOP and HELP).

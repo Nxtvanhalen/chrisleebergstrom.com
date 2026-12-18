@@ -47,7 +47,7 @@ export default function OtherPursuits() {
                 along on Substack as I publish it, one installment at a time.
               </p>
               <p className="mt-6 font-mono text-[10px] tracking-[0.25em] uppercase text-white/70 transition-colors group-hover:text-white">
-                Read on Substack →
+                Read on Substack <span aria-hidden="true">→</span>
               </p>
             </div>
           </a>

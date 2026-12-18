@@ -61,7 +61,7 @@ The full page is https://chrisleebergstrom.com/technical. In short:
 4. **Ship** (Chris decides) — he reviews the change before it merges and decides when it deploys; errors from the live site are reported back.
 5. **Keep** (written down) — every project keeps its own instructions and a record of what changed and why.
 
-Worked example: this site's strict Content Security Policy is checked by an end-to-end suite that opens every page in the sitemap in a real browser and fails on any policy violation or WCAG A/AA accessibility error. The code is public: https://github.com/Nxtvanhalen/chrisleebergstrom.com
+Worked example: this site's strict Content Security Policy is checked by an end-to-end suite that opens every page in the sitemap in a real browser and fails on any policy violation or any serious or critical WCAG A/AA accessibility problem. The code is public: https://github.com/Nxtvanhalen/chrisleebergstrom.com
 
 Tools as of December 2026: Claude Code does most of the building and Codex reviews anything going live; DeepSeek and Gemini, among others, give second and third opinions; local models handle private data.
 

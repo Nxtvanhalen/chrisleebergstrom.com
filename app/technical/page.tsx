@@ -222,12 +222,13 @@ export default async function TechnicalPage() {
                 end-to-end suite
               </a>{' '}
               opens every page in the sitemap in a real browser and fails if the policy blocks
-              anything, if the page loses its single main heading, or if it breaks a WCAG A or AA
-              accessibility rule. Lint, type checks and unit tests run alongside it. The code is{' '}
+              anything, if the page loses its single main heading, or if it has a serious or
+              critical WCAG A or AA accessibility problem. Lint, type checks and unit tests run
+              alongside it. All of it, tests included, is{' '}
               <a href={REPO} target="_blank" rel="noopener noreferrer" className={LINK}>
-                public
+                on GitHub
               </a>
-              , tests included.
+              .
             </Reveal>
           </div>
         </section>
