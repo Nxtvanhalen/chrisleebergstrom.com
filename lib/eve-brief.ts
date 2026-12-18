@@ -19,8 +19,7 @@
 import { readTextWithLimit } from './eve-validation';
 
 export type BriefLoadResult =
-  | { kind: 'loaded'; text: string; etag: string | null }
-  | { kind: 'not-modified' };
+  { kind: 'loaded'; text: string; etag: string | null } | { kind: 'not-modified' };
 
 export type BriefLoader = (options: {
   etag: string | null;

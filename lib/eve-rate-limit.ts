@@ -18,8 +18,7 @@ export type RateLimiterOptions = {
 };
 
 export type RateLimitVerdict =
-  | { allowed: true }
-  | { allowed: false; scope: 'ip' | 'global'; retryAfterMs: number };
+  { allowed: true } | { allowed: false; scope: 'ip' | 'global'; retryAfterMs: number };
 
 export type RateLimiter = {
   check(ip: string): RateLimitVerdict;
