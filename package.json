@@ -22,8 +22,8 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@sentry/bun": "^11.28.0",
-    "@sentry/nextjs": "^11.28.0",
+    "@sentry/bun": "^11.29.0",
+    "@sentry/nextjs": "^11.29.0",
     "@tailwindcss/postcss": "^4.3.5",
     "fast-xml-parser": "^5.12.1",
     "motion": "^15.0.3",
